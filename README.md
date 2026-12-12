@@ -105,6 +105,25 @@ A conversational weather platform for India. Responses are grounded in retrieved
 
 **Focus:** LLM Applications • Data Grounding • UX
 
+<div align="center">
+
+<a href="https://github.com/Praveen-kumar625/reconcilehub">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Praveen-kumar625&repo=reconcilehub&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" alt="ReconcileHub" />
+</a>
+<a href="https://github.com/Praveen-kumar625/RoadSOS">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Praveen-kumar625&repo=RoadSOS&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" alt="RoadSOS" />
+</a>
+
+<a href="https://github.com/Praveen-kumar625/rapid-response">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Praveen-kumar625&repo=rapid-response&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" alt="Rapid Response" />
+</a>
+<a href="https://github.com/Praveen-kumar625/VaaniAI">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Praveen-kumar625&repo=VaaniAI&theme=tokyonight&hide_border=true&bg_color=0D1117" width="48%" alt="VaaniAI" />
+</a>
+
+</div>
+
+
 ---
 
 ## Open-Source Contributions
@@ -233,6 +252,15 @@ My contribution rule: understand the repository first, reproduce before fixing, 
 
 
 ---
+
+
+## Ask Me About
+
+- Building LLM applications and RAG pipelines that stay grounded in real data
+- Backend engineering with Node.js, Express, and Python
+- Data structures and algorithms — 554 problems and counting
+- Contributing to large open-source codebases like scikit-learn and LangChain
+- Turning a hackathon idea into a working product under time pressure
 
 ## Currently
 
