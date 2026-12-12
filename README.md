@@ -225,16 +225,6 @@ My contribution rule: understand the repository first, reproduce before fixing, 
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Praveen-kumar625/Praveen-kumar625/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Praveen-kumar625/Praveen-kumar625/output/github-contribution-grid-snake.svg" />
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Praveen-kumar625/Praveen-kumar625/output/github-contribution-grid-snake.svg" width="100%" />
-</picture>
-
-</div>
-
-<div align="center">
-
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer quote" />
 
 </div>
