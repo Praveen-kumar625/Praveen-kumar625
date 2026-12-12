@@ -213,13 +213,15 @@ My contribution rule: understand the repository first, reproduce before fixing, 
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Praveen-kumar625&theme=tokyo-night&hide_border=true&bg_color=0D1117" width="100%" alt="Contribution activity graph" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Praveen-kumar625&theme=tokyonight" width="100%" alt="Profile details" />
 
 </div>
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Praveen-kumar625&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" width="100%" alt="GitHub trophies" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Praveen-kumar625&theme=tokyonight" width="32%" alt="Repos per language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Praveen-kumar625&theme=tokyonight" width="32%" alt="Most commit language" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Praveen-kumar625&theme=tokyonight" width="32%" alt="Productive time" />
 
 </div>
 
