@@ -171,6 +171,24 @@ My contribution rule: understand the repository first, reproduce before fixing, 
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=fff"/>
 </p>
 
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,cpp,js,java,react,nodejs,express,mongodb,mysql,git,github,docker,aws,figma,vercel&perline=8" alt="Tech stack icons" />
+
+</div>
+
+---
+
+## Certifications & Achievements
+
+- **NPTEL Cloud Computing** — Elite, Topper 2%, 90% (Jan–Apr 2026)
+- **UI/UX Design Fundamentals** — Skill2Scale Digital (2026)
+- **Cyber Security for Beginners** — Edureka / MindLuster (Apr 2026)
+- **ICPC 2026 Online Challenge 2** — optimisation solver, score 889.438
+- **NASA Space Apps** — Team AgniDrishti, AgniCal backend and AI/ML
+- **Razorpay AI Buildathon** — ReconcileHub
+- **LeetCode** — 554 problems, 339-day streak, monthly badges through 2026
+
 ---
 
 ## Stats
@@ -198,6 +216,29 @@ My contribution rule: understand the repository first, reproduce before fixing, 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=Praveen-kumar625&theme=tokyo-night&hide_border=true&bg_color=0D1117" width="100%" alt="Contribution activity graph" />
 
 </div>
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Praveen-kumar625&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" width="100%" alt="GitHub trophies" />
+
+</div>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Praveen-kumar625/Praveen-kumar625/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Praveen-kumar625/Praveen-kumar625/output/github-contribution-grid-snake.svg" />
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Praveen-kumar625/Praveen-kumar625/output/github-contribution-grid-snake.svg" width="100%" />
+</picture>
+
+</div>
+
+<div align="center">
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Developer quote" />
+
+</div>
+
 
 ---
 
