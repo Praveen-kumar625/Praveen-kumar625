@@ -2,11 +2,11 @@
 
 # Praveen Kumar Jayswal
 
-### Software Engineer • Full-Stack Developer • AI Builder
+### AI Engineer • Full-Stack Developer • Open-Source Contributor
 
-I build **production-oriented web applications, AI-powered systems, and resilient digital products** that turn complex real-world problems into practical software.
+I build **AI-powered systems and production-oriented web applications** that solve real problems for real people.
 
-Currently pursuing **B.Tech in Computer Science & Engineering at RGPV Bhopal**, with a strong focus on **Full-Stack Engineering, AI/LLM applications, system design, and problem solving**.
+B.Tech in Computer Science & Engineering at **Baderia Global Institute of Engineering and Management, Jabalpur** (RGPV Bhopal), graduating 2028.
 
 <br/>
 
@@ -19,172 +19,144 @@ Currently pursuing **B.Tech in Computer Science & Engineering at RGPV Bhopal**, 
 <a href="mailto:praveenjayswal625@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-<a href="https://github.com/Praveen-kumar625">
-  <img src="https://img.shields.io/badge/GitHub-Explore-181717?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://topmate.io/praveen_kumar_jayswal">
+  <img src="https://img.shields.io/badge/Topmate-Mentorship-FF6B35?style=for-the-badge&logoColor=white" />
 </a>
 
 </div>
 
 ---
 
-# 👋 About Me
+## Proof of Work
 
-I'm a **Computer Science engineering student and software builder** interested in creating technology that is useful beyond a demo.
+| Area | Evidence |
+|---|---|
+| **Problem solving** | 554 LeetCode problems solved, 339-day streak, 735 submissions |
+| **Open source** | Pull request open in **scikit-learn** ([#35623](https://github.com/scikit-learn/scikit-learn/pull/35623)) — fixes never-OOB values in ensemble estimators, CI green, regression tests added |
+| **Open source** | Bug reproduced and fix prepared for **LangChain** Qdrant integration — numpy array embeddings rejected by validation |
+| **Competitive programming** | ICPC 2026 Online Challenge 2 (Codeforces) — optimisation solver scoring **889.438** |
+| **Certification** | NPTEL Cloud Computing — **Elite, Topper 2%, 90%** |
+| **Mentorship** | Live on [Topmate](https://topmate.io/praveen_kumar_jayswal) — DSA mock interviews and backend mentorship |
+
+> Every number above is verifiable. I do not claim what I cannot prove.
+
+---
+
+## About Me
+
+I am a computer science student and software builder. My goal is simple: become an engineer whose work holds up in production, not only in a demo.
 
 My work sits at the intersection of:
 
-- **Full-Stack Web Engineering**
-- **Artificial Intelligence & LLM Applications**
-- **Modern UI/UX Engineering**
-- **System Architecture**
-- **Problem Solving & DSA**
-- **Hackathons & Rapid Product Development**
-- **Resilient / Offline-First Applications**
+- **AI / ML Engineering** — LLM applications, RAG pipelines, AI agents
+- **Full-Stack Engineering** — React frontends, Node.js and Python backends, real databases
+- **Problem Solving** — data structures and algorithms, practised daily
+- **Open Source** — reading large codebases, fixing real bugs, writing regression tests
+- **Real-World Systems** — emergency response, road safety, weather intelligence
 
-I enjoy taking an idea from:
+I take an idea through the full journey:
 
 **Problem → Research → Architecture → Development → Testing → Deployment → Iteration**
 
-Rather than building software only for the sake of technology, I focus on understanding the underlying problem and designing solutions that are **usable, maintainable, scalable, and meaningful**.
-
 ---
 
-# ⚡ What I Build
-
-### 🌐 Full-Stack Applications
-Modern responsive applications with strong frontend experiences, structured backend APIs, databases, authentication, and deployment workflows.
-
-### 🤖 AI-Powered Products
-LLM-powered applications using techniques such as:
-
-- Retrieval-Augmented Generation (RAG)
-- AI-assisted workflows
-- Multimodal AI
-- Grounded AI pipelines
-- Conversational interfaces
-- AI agents and automation
-
-### 🚨 Real-World & Emergency Systems
-Technology focused on scenarios where **reliability, speed, resilience, and usability** matter.
-
-### 🎨 Product-Focused Interfaces
-I enjoy transforming complex functionality into interfaces that are intuitive, accessible, responsive, and visually engaging.
-
----
-
-# 🧠 Engineering Philosophy
+## Engineering Philosophy
 
 > **Build with purpose. Validate with evidence. Engineer for reality.**
 
-My approach is centered around a few principles:
+**Problem First** — understand the actual problem before choosing technology.
 
-**Problem First**  
-Understand the actual problem before choosing the technology.
+**Evidence Before Claims** — reproduce the bug, measure the result, then speak.
 
-**Architecture Before Complexity**  
-Keep systems modular, maintainable, and easier to evolve.
+**Architecture Before Complexity** — keep systems modular and easy to evolve.
 
-**User Experience Matters**  
-A technically powerful system is not useful if users cannot understand or operate it.
+**AI Should Be Useful** — use AI where it gives measurable value, not for the label.
 
-**AI Should Be Useful**  
-Use AI where it provides measurable value rather than adding AI simply for the label.
+**Reliability Over Hype** — prefer robust engineering over unnecessary complexity.
 
-**Reliability Over Hype**  
-Prefer robust engineering decisions over unnecessary complexity.
-
-**Continuous Learning**  
-Every project is an opportunity to improve engineering depth.
+**Small, Correct, Complete** — the smallest solution that fully solves the problem.
 
 ---
 
-# 🔭 Current Focus
+## Featured Projects
 
-### Building
+### ReconcileHub
+A reconciliation platform built for the Razorpay AI Buildathon. Matches records across sources and flags mismatches, with an AI-assisted review flow.
 
-🚨 **RoadSOS / ASTRAX**  
-An AI-assisted road safety and emergency response platform exploring automated accident detection and emergency coordination.
+**Focus:** AI Engineering • Full Stack • Fintech
 
-🌦️ **WeatherGPT India**  
-A conversational weather intelligence platform designed around grounded weather information, alerts, personalization, and decision-oriented responses.
+### AgniCal
+Built with Team AgniDrishti for NASA Space Apps. I worked on the backend and the AI/ML side of the product.
 
-🌍 **Sustainability Intelligence Hub**  
-An AI/data-driven platform focused on understanding environmental and supply-chain risks.
+**Focus:** AI/ML • Backend • Hackathon Product
 
-### Learning
+### RoadSOS / ASTRAX
+An AI-assisted road safety and emergency response platform. The problem is the delay between an accident and emergency help. The system explores automated accident detection and faster emergency coordination.
 
-- Advanced AI Agents
-- Multimodal AI
-- Retrieval-Augmented Generation
-- AI system architecture
-- Backend engineering
-- Docker & containerized deployments
-- System design
-- Data structures & algorithms
+**Focus:** Emergency Technology • AI • Full Stack
 
-### Open to Collaborate On
+### WeatherGPT India
+A conversational weather platform for India. Responses are grounded in retrieved weather data, so the AI layer explains verified information instead of inventing it.
 
-I’m interested in collaborating on:
-
-- Open-source projects
-- AI/ML applications
-- Full-stack products
-- Developer tools
-- Emergency & public-safety technology
-- Hackathon projects
-- Experimental AI systems
-- Projects solving real-world problems
+**Focus:** LLM Applications • Data Grounding • UX
 
 ---
 
-# 🛠️ Technical Stack
+## Open-Source Contributions
 
-## Frontend
+**scikit-learn** — [PR #35623](https://github.com/scikit-learn/scikit-learn/pull/35623)
+`BaggingClassifier` gave `NaN` for samples that were never out-of-bag, while forest estimators and `BaggingRegressor` gave `0`. I made the behaviour consistent, removed the divide warning, corrected the OOB documentation, and added regression tests.
+
+**LangChain** — Qdrant vector store fix
+`similarity_search_by_vector()` rejected numpy array embeddings even though qdrant-client supports them. I reproduced the bug, found the root cause in the validation step, and prepared a fix that accepts array-like embeddings while keeping clear errors for invalid types, with regression tests that fail before the fix and pass after it.
+
+My contribution rule: understand the repository first, reproduce before fixing, write natural code in the project's own style, test everything, and never claim a result without evidence.
+
+---
+
+## Technical Stack
+
+**Languages**
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=fff"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=fff"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=fff"/>
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=fff"/>
+</p>
+
+**AI / ML**
+
+<p>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=fff"/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=fff"/>
+<img src="https://img.shields.io/badge/RAG-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/AI_Agents-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=fff"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=fff"/>
+</p>
+
+**Frontend**
 
 <p>
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000"/>
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=fff"/>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=fff"/>
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=fff"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=fff"/>
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=fff"/>
 </p>
 
-## Backend
+**Backend & Databases**
 
 <p>
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=fff"/>
 <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=fff"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=fff"/>
-</p>
-
-## Databases
-
-<p>
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=fff"/>
 <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=fff"/>
 </p>
 
-## AI / Data
-
-<p>
-<img src="https://img.shields.io/badge/Generative_AI-4285F4?style=for-the-badge&logo=google&logoColor=fff"/>
-<img src="https://img.shields.io/badge/RAG-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI_Agents-7C3AED?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Databricks-EF3B2D?style=for-the-badge&logo=databricks&logoColor=fff"/>
-</p>
-
-## Languages
-
-<p>
-<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=fff"/>
-<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=fff"/>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=fff"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=fff"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000"/>
-</p>
-
-## DevOps / Tools
+**Tools & Cloud**
 
 <p>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=fff"/>
@@ -196,146 +168,7 @@ I’m interested in collaborating on:
 
 ---
 
-# 🚀 Featured Projects
-
-## 🌦️ WeatherGPT India
-
-### Conversational AI for Weather Intelligence
-
-A weather-focused conversational platform designed to transform meteorological information into **clear, contextual, and actionable intelligence**.
-
-### What I’m Building
-
-- Conversational weather queries
-- Weather forecasting and alerts
-- Location-aware intelligence
-- Role-based personalization
-- AI-assisted weather explanations
-- Interactive weather visualization
-- Grounded responses using verified data sources
-- Multilingual interaction
-
-### Engineering Focus
-
-**Reliable data → structured processing → AI reasoning → useful response**
-
-The goal is to prevent the AI layer from becoming a source of fabricated weather information by grounding responses in externally retrieved weather data.
-
-**Focus:** AI Engineering • Full Stack • Data Grounding • UX
-
----
-
-## 🚨 RoadSOS / ASTRAX
-
-### AI-Assisted Road Safety & Emergency Response
-
-A road-safety platform designed around the problem of **delays between accidents and emergency response**.
-
-### Core Concept
-
-Use device/sensor signals and software automation to support faster accident detection and emergency notification workflows.
-
-### Engineering Areas
-
-- Accident detection concepts
-- Sensor / IMU data processing
-- Emergency workflows
-- Real-time communication
-- Full-stack application architecture
-- Safety-oriented UX
-
-**Focus:** Emergency Technology • AI • Full Stack • Real-World Impact
-
----
-
-## 🏥 Rapid Crisis Response
-
-### Resilient Emergency Coordination Platform
-
-A tactical coordination concept designed for environments where connectivity may be unreliable.
-
-### Core Ideas
-
-- Offline-first architecture
-- Emergency coordination
-- Situational awareness
-- Resilient application workflows
-- Data synchronization
-- AI-assisted decision support
-
-**Focus:** Resilience • Emergency Systems • Full Stack • AI
-
----
-
-## 🌍 Sustainability Intelligence Hub
-
-### AI + Data Intelligence for Supply-Chain Risk
-
-A data-driven platform exploring how AI and modern data infrastructure can help identify environmental and supply-chain risks.
-
-### Technology Direction
-
-- Data engineering
-- Analytics workflows
-- AI-assisted insights
-- Risk intelligence
-- Large-scale data processing
-
-**Focus:** Data • AI • Sustainability • Analytics
-
----
-
-# 🏆 Competitions & Achievements
-
-### Competitive Programming
-
-🏅 Active participant in **ICPC-oriented competitive programming and problem-solving activities**.
-
-### Hackathons & Innovation
-
-🚀 Participated in technology-focused competitions and hackathons, including:
-
-- Google Solution Challenge
-- IIT Madras ecosystem events
-- National-level hackathons
-- AI-focused innovation challenges
-
-### Team Leadership
-
-👨‍💻 Experience leading multidisciplinary student teams across:
-
-- Architecture
-- Frontend
-- Backend
-- AI integration
-- Cloud / DevOps
-- Testing
-- Presentation
-
-I enjoy breaking large problems into smaller engineering responsibilities and keeping teams aligned around a common product goal.
-
----
-
-# 🤝 Collaboration
-
-I believe great products are rarely built by one person.
-
-I enjoy collaborating with people who bring different strengths:
-
-**Designers** → intuitive product experiences  
-**Developers** → reliable software architecture  
-**AI Engineers** → intelligent systems  
-**Researchers** → evidence and validation  
-**Product Thinkers** → user-focused solutions  
-**Open-Source Contributors** → community-driven engineering
-
-My goal in collaboration is simple:
-
-> **Share knowledge → build together → review honestly → improve continuously.**
-
----
-
-# 📈 GitHub Activity
+## GitHub Activity
 
 <div align="center">
 
@@ -355,98 +188,33 @@ My goal in collaboration is simple:
 
 ---
 
-# 📚 Currently Improving
+## Currently
 
-I'm continuously strengthening my foundations in:
+- Contributing to AI/ML open-source projects, one genuine issue at a time
+- Strengthening data structures, algorithms, and system design
+- Learning advanced AI agents, RAG architecture, and backend engineering depth
+- Open to internships, open-source collaboration, and hackathon teams
 
-- Data Structures & Algorithms
-- Object-Oriented Programming
-- System Design
-- Backend Architecture
-- Database Design
-- AI Engineering
-- Distributed Systems Concepts
-- Cloud & DevOps
-- Software Testing
-- Product & UI/UX Thinking
+## Career Direction
+
+**Understand the problem → Design the system → Build the product → Integrate intelligence → Test and validate → Deploy → Measure → Improve**
+
+My long-term goal is to build reliable, intelligent, human-centred software that creates measurable value in the real world.
 
 ---
 
-# 🎯 Career Direction
+## Let's Connect
 
-I’m working toward becoming an engineer who can contribute across the complete product lifecycle:
-
-**Understand the problem**
-
-↓
-
-**Design the system**
-
-↓
-
-**Build the product**
-
-↓
-
-**Integrate intelligence**
-
-↓
-
-**Test & validate**
-
-↓
-
-**Deploy**
-
-↓
-
-**Measure**
-
-↓
-
-**Improve**
-
-My long-term goal is to build **reliable, intelligent and human-centered software systems** that create measurable value in the real world.
-
----
-
-# 📬 Let's Connect
-
-I'm always interested in meeting people who are building something meaningful.
-
-Whether you're:
-
-- Hiring for a software engineering opportunity
-- Looking for a technical collaborator
-- Building an open-source project
-- Working on an AI product
-- Exploring a hackathon idea
-- Interested in exchanging engineering knowledge
-
-Feel free to connect.
+- **Portfolio:** https://praveen-kumar-jayswal.vercel.app/
+- **LinkedIn:** https://linkedin.com/in/praveen-kumar-jayswal-7b532226b
+- **Email:** praveenjayswal625@gmail.com
+- **Topmate:** https://topmate.io/praveen_kumar_jayswal
+- **LeetCode:** https://leetcode.com/u/praveen-kumar625/
 
 <div align="center">
 
-### 🌐 Portfolio
-**https://praveen-kumar-jayswal.vercel.app/**
+### Build useful things. Learn deeply. Ship relentlessly.
 
-### 💼 LinkedIn
-**https://linkedin.com/in/praveen-kumar-jayswal-7b532226b**
-
-### 📧 Email
-**praveenjayswal625@gmail.com**
-
-### 💻 GitHub
-**https://github.com/Praveen-kumar625**
-
-</div>
-
----
-
-<div align="center">
-
-### 💡 Build useful things. Learn deeply. Ship relentlessly.
-
-<i>“Turning real-world problems into thoughtfully engineered software.”</i>
+<i>Turning real-world problems into thoughtfully engineered software.</i>
 
 </div>
